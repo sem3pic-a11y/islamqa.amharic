@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="am" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ኢስላም ጥያቄና መልስ — የእስልምና ጥያቄዎች በአማርኛ</title>
+  <meta name="description" content="በአማርኛ ቋንቋ የእስልምና ሃይማኖታዊ ጥያቄዎችን እና መልሶችን የያዘ ድረ-ገጽ።" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@500;700&family=Noto+Sans+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <span class="brand-mark">ኢስላም ጥያቄና መልስ</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">መነሻ</a>
+        <a href="category.html?cat=aqeedah">አቂዳ</a>
+        <a href="category.html?cat=fiqh">ፊቅህ</a>
+        <a href="category.html?cat=worship">ዒባዳ</a>
+        <a href="category.html?cat=family">ቤተሰብ</a>
+        <a href="search.html">ፍለጋ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>የእስልምና ጥያቄዎችዎን በአማርኛ ይጠይቁ</h1>
+      <p>በዕለት ተዕለት ህይወት ስለሚያጋጥሙ የሃይማኖት ጉዳዮች ግልጽ፣ በምንጭ የተደገፉ ምላሾችን ያግኙ።</p>
+      <form data-search-form>
+        <div class="search-box">
+          <input type="search" name="q" placeholder="ጥያቄዎን ይፈልጉ..." aria-label="ፍለጋ" />
+          <button type="submit">ፈልግ</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="section">
+      <div class="section-head">
+        <h2>ምድቦች</h2>
+      </div>
+      <div class="rule"></div>
+      <div id="home-categories" class="category-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>የቅርብ ጊዜ ጥያቄዎች</h2>
+        <a class="see-all" href="search.html">ሁሉንም ይመልከቱ &rarr;</a>
+      </div>
+      <div class="rule"></div>
+      <div id="home-latest" class="question-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 ኢስላም ጥያቄና መልስ</span>
+      <span>ይዘት ለማበርከት ይህን ፕሮጀክት በ GitHub ላይ ይመልከቱ</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
